@@ -1,0 +1,9 @@
+streamlit
+gTTS
+speechrecognition
+pydub
+transformers
+sentence-transformers
+faiss-cpu
+numpy
+torch
